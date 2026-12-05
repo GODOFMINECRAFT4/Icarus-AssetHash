@@ -2,15 +2,15 @@ LogInit: Display: Loading text-based GConfig....
 LogPakFile: Display: Using command line for crypto configuration
 LogPakFile: Display: Pak File: J:\SteamLibrary\steamapps\common\Icarus\Icarus\Content\Paks\pakchunk0_s28-WindowsNoEditor.pak
 LogPakFile: Display:     Version: 11
-LogPakFile: Display:     IndexOffset: 1318099109
+LogPakFile: Display:     IndexOffset: 1317755774
 LogPakFile: Display:     IndexSize: 45442
-LogPakFile: Display:     IndexHash: 560FB4CB973A34819DEAF2328C81697D0A597460
+LogPakFile: Display:     IndexHash: 0E95DE9B227DCFD0F2535BF4044CB761AEFE2533
 LogPakFile: Display:     bEncryptedIndex: 0
 LogPakFile: Display:     EncryptionKeyGuid: 00000000000000000000000000000000
 LogPakFile: Display:     CompressionMethods:
 LogPakFile: Display:         None
 LogPakFile: Display:         Oodle
-LogPakFile: Display: Unreal pak executed in 0.011228 seconds
+LogPakFile: Display: Unreal pak executed in 0.008863 seconds
 LogInit: Display: Loading text-based GConfig....
 LogPakFile: Display: Using command line for crypto configuration
 LogPakFile: Display: Mount point ../../../Icarus/Content/Maps/Terrain_019_DLC/
@@ -554,10 +554,10 @@ LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y3.uexp" offset: 572
 LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y3.umap" offset: 573124828, size: 39029 bytes, sha1: A051DF752A4CB1ADD00456ACB0B68E1367EA1630, compression: Oodle.
 LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y4.uexp" offset: 573571072, size: 896410 bytes, sha1: BBC9E010FDFA3995B90307D000369DDE3F35630C, compression: Oodle.
 LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y4.umap" offset: 574467587, size: 44665 bytes, sha1: 56954FE53AEB4A61E53FE6CE86EC10B2588C2241, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5.uexp" offset: 574619648, size: 940135 bytes, sha1: 2A09BD1AE0660BCC4FDAE1144722E0D2074078E2, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5.umap" offset: 575559936, size: 81538 bytes, sha1: C5D7D1A5649C678D57598EBEA2E00D2BFDDBAB0B, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x0_y0LOD/T_PROXY_T019_Generated_x0_y0_LOD1_Diffuse.uasset" offset: 575641563, size: 914 bytes, sha1: FE074BC4C005D8F02CA5509A1B588FB07B67CBF1, compression: None.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x0_y0LOD/T_PROXY_T019_Generated_x0_y0_LOD1_Diffuse.uexp" offset: 575642530, size: 2994 bytes, sha1: E42DA63DB4AA811C4D23F0DCE9E6F00CD7028F16, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5.uexp" offset: 574619648, size: 940136 bytes, sha1: 2EED628F4FD69352ABB461EE57069BB2964C2986, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5.umap" offset: 575559937, size: 81538 bytes, sha1: C5D7D1A5649C678D57598EBEA2E00D2BFDDBAB0B, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x0_y0LOD/T_PROXY_T019_Generated_x0_y0_LOD1_Diffuse.uasset" offset: 575641564, size: 914 bytes, sha1: FE074BC4C005D8F02CA5509A1B588FB07B67CBF1, compression: None.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x0_y0LOD/T_PROXY_T019_Generated_x0_y0_LOD1_Diffuse.uexp" offset: 575642531, size: 2994 bytes, sha1: E42DA63DB4AA811C4D23F0DCE9E6F00CD7028F16, compression: Oodle.
 LogPakFile: Display: "Sublevels/Generated/T019_Generated_x0_y0LOD/T_PROXY_T019_Generated_x0_y0_LOD1_Diffuse.ubulk" offset: 575668224, size: 1693100 bytes, sha1: 2AE49F2FA8F2CB6B3569062423911C7161437CE4, compression: Oodle.
 LogPakFile: Display: "Sublevels/Generated/T019_Generated_x0_y0LOD/T_PROXY_T019_Generated_x0_y0_LOD1_Normal.uasset" offset: 577361429, size: 668 bytes, sha1: 263128E8FF1786C764054C87724CC51C25F11518, compression: Oodle.
 LogPakFile: Display: "Sublevels/Generated/T019_Generated_x0_y0LOD/T_PROXY_T019_Generated_x0_y0_LOD1_Normal.uexp" offset: 577362170, size: 5762 bytes, sha1: 78718A666334A43DB9FF7FB690BFCC4CC56574FB, compression: Oodle.
@@ -1672,14 +1672,14 @@ LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/SM_PROXY_T019_
 LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/SM_PROXY_T019_Generated_x5_y6_LOD1.uexp" offset: 1215301093, size: 1561713 bytes, sha1: B9356471B1432521463E2CB12692C1B3C49D69F7, compression: Oodle.
 LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/T019_Generated_x5_y6_LOD1.uexp" offset: 1216862911, size: 918 bytes, sha1: 25958264CCB327FFAF305B3CCFE4D2E7850A857C, compression: None.
 LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/T019_Generated_x5_y6_LOD1.umap" offset: 1216863882, size: 1415 bytes, sha1: F075FAFBD0DA9B63F3E398A29CE8F250F3C2B251, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/T_PROXY_T019_Generated_x5_y6_LOD2_Normal.uasset" offset: 1216865370, size: 668 bytes, sha1: 55649A3151D3A9D3ADA4BB3A68574E1B2DDA79FA, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/T_PROXY_T019_Generated_x5_y6_LOD2_Normal.uexp" offset: 1216866111, size: 5751 bytes, sha1: 28ED73B1490E294E0CBE49519A6B4A30810C84FC, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/T_PROXY_T019_Generated_x5_y6_LOD2_Diffuse.uasset" offset: 1216865370, size: 914 bytes, sha1: ABEDA1574932849236CC108D60E71B7326DA2631, compression: None.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/T_PROXY_T019_Generated_x5_y6_LOD2_Diffuse.uexp" offset: 1216866337, size: 2687 bytes, sha1: B2129EE68599814CEEEDBB9DA520D19DB23F1EF1, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/T_PROXY_T019_Generated_x5_y6_LOD2_Diffuse.ubulk" offset: 1216869097, size: 309986 bytes, sha1: 93F1C8E7E8C299205AD0762E323E6DB3BA3B1A40, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/T_PROXY_T019_Generated_x5_y6_LOD2_Normal.uasset" offset: 1217179156, size: 668 bytes, sha1: 55649A3151D3A9D3ADA4BB3A68574E1B2DDA79FA, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/T_PROXY_T019_Generated_x5_y6_LOD2_Normal.uexp" offset: 1217179897, size: 5751 bytes, sha1: 28ED73B1490E294E0CBE49519A6B4A30810C84FC, compression: Oodle.
 LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/T_PROXY_T019_Generated_x5_y6_LOD2_Normal.ubulk" offset: 1217396736, size: 1177258 bytes, sha1: D12FE92C057CBF861C6F37D976B43C6F81572DFD, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/T_PROXY_T019_Generated_x5_y6_LOD2_Diffuse.uasset" offset: 1218574083, size: 914 bytes, sha1: ABEDA1574932849236CC108D60E71B7326DA2631, compression: None.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/T_PROXY_T019_Generated_x5_y6_LOD2_Diffuse.uexp" offset: 1218575050, size: 2687 bytes, sha1: B2129EE68599814CEEEDBB9DA520D19DB23F1EF1, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/T_PROXY_T019_Generated_x5_y6_LOD2_Diffuse.ubulk" offset: 1218577810, size: 309986 bytes, sha1: 93F1C8E7E8C299205AD0762E323E6DB3BA3B1A40, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/M_PROXY_T019_Generated_x5_y6_LOD2.uasset" offset: 1218887869, size: 1483 bytes, sha1: 0B7248E484F8BA07B7C002F67600BC953FEEAACA, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/M_PROXY_T019_Generated_x5_y6_LOD2.uexp" offset: 1218889425, size: 75615 bytes, sha1: 749BFF0F7776540705AA283A4A421C64D0E2C3E6, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/M_PROXY_T019_Generated_x5_y6_LOD2.uasset" offset: 1218574083, size: 1483 bytes, sha1: 0B7248E484F8BA07B7C002F67600BC953FEEAACA, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/M_PROXY_T019_Generated_x5_y6_LOD2.uexp" offset: 1218575639, size: 75615 bytes, sha1: 749BFF0F7776540705AA283A4A421C64D0E2C3E6, compression: Oodle.
 LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/SM_PROXY_T019_Generated_x5_y6_LOD2.uasset" offset: 1219493888, size: 1436 bytes, sha1: 2434EC78F97C42648B836FD0E3AE421200D21DEA, compression: Oodle.
 LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/SM_PROXY_T019_Generated_x5_y6_LOD2.uexp" offset: 1219495397, size: 1480096 bytes, sha1: 54286718A5E25EB45FDF9B4AF6C81AB5AFD7F3F6, compression: Oodle.
 LogPakFile: Display: "Sublevels/Generated/T019_Generated_x5_y6LOD/T019_Generated_x5_y6_LOD2.uexp" offset: 1220975598, size: 918 bytes, sha1: 3FD23A83B6F898FC460DE6EDD5BB4614165F61D4, compression: None.
@@ -1840,17 +1840,17 @@ LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/SM_PROXY_T019_
 LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/SM_PROXY_T019_Generated_x6_y5_LOD1.uexp" offset: 1311770085, size: 3101211 bytes, sha1: 60C0EE4F1627836A5ECB38AC4BD38ED6A2748B63, compression: Oodle.
 LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/T019_Generated_x6_y5_LOD1.uexp" offset: 1314871433, size: 918 bytes, sha1: 5EAA700AFAFE48E22B164AE2B7A5D483ED4A1D67, compression: None.
 LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/T019_Generated_x6_y5_LOD1.umap" offset: 1314872404, size: 1415 bytes, sha1: 4373A1964841CFD49D1CFAE8277D8D721212072B, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/T_PROXY_T019_Generated_x6_y5_LOD2_Diffuse.uasset" offset: 1314873892, size: 914 bytes, sha1: CF013BBF05C33CBD80FFA1585994481E06E7104D, compression: None.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/T_PROXY_T019_Generated_x6_y5_LOD2_Diffuse.uexp" offset: 1314874859, size: 2473 bytes, sha1: 0C7A321642AC75BDD96BE572D1D5F6233B5A693B, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/T_PROXY_T019_Generated_x6_y5_LOD2_Diffuse.ubulk" offset: 1314914304, size: 435037 bytes, sha1: B9243D50E82765CBC047333AC980B2E50B251C71, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/T_PROXY_T019_Generated_x6_y5_LOD2_Normal.uasset" offset: 1315349414, size: 668 bytes, sha1: 94ADC434C732275111B33C69B73BD0DA1561904A, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/T_PROXY_T019_Generated_x6_y5_LOD2_Normal.uexp" offset: 1315350155, size: 5749 bytes, sha1: 8ECEC6460CBD3D40E0BADDC6C9AD34A2C169D10C, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/T_PROXY_T019_Generated_x6_y5_LOD2_Normal.ubulk" offset: 1315962880, size: 1315252 bytes, sha1: BDDB4F1A5D7FD447F59F8339136A8D99CAEA8FB3, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/M_PROXY_T019_Generated_x6_y5_LOD2.uasset" offset: 1317278221, size: 1459 bytes, sha1: 76E42989C4C92DAA313970FD5292A87DF809E39D, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/M_PROXY_T019_Generated_x6_y5_LOD2.uexp" offset: 1317279753, size: 74965 bytes, sha1: 8DAF893BA70B588FF45082FEC399C457DAD94291, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/SM_PROXY_T019_Generated_x6_y5_LOD2.uasset" offset: 1317354791, size: 1436 bytes, sha1: 2B9E4DB2F47904D7DC5036262483DC0ECFC9C319, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/SM_PROXY_T019_Generated_x6_y5_LOD2.uexp" offset: 1317356300, size: 740261 bytes, sha1: B90FDC49FA5B368D0E854073B22D98716F784DF2, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/T019_Generated_x6_y5_LOD2.uexp" offset: 1318096650, size: 918 bytes, sha1: AA45485EA3E9F7F1BD96A475690C511684419C0C, compression: None.
-LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/T019_Generated_x6_y5_LOD2.umap" offset: 1318097621, size: 1415 bytes, sha1: DE40282FD7515639B9CCFCAAD4ACF506D3F83188, compression: Oodle.
-LogPakFile: Display: 1838 files (1127092866 bytes), (0 filtered bytes).
-LogPakFile: Display: Unreal pak executed in 0.732967 seconds
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/T_PROXY_T019_Generated_x6_y5_LOD2_Normal.uasset" offset: 1314873892, size: 668 bytes, sha1: 94ADC434C732275111B33C69B73BD0DA1561904A, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/T_PROXY_T019_Generated_x6_y5_LOD2_Normal.uexp" offset: 1314874633, size: 5749 bytes, sha1: 8ECEC6460CBD3D40E0BADDC6C9AD34A2C169D10C, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/T_PROXY_T019_Generated_x6_y5_LOD2_Normal.ubulk" offset: 1314914304, size: 1315252 bytes, sha1: BDDB4F1A5D7FD447F59F8339136A8D99CAEA8FB3, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/T_PROXY_T019_Generated_x6_y5_LOD2_Diffuse.uasset" offset: 1316229645, size: 914 bytes, sha1: CF013BBF05C33CBD80FFA1585994481E06E7104D, compression: None.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/T_PROXY_T019_Generated_x6_y5_LOD2_Diffuse.uexp" offset: 1316230612, size: 2473 bytes, sha1: 0C7A321642AC75BDD96BE572D1D5F6233B5A693B, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/T_PROXY_T019_Generated_x6_y5_LOD2_Diffuse.ubulk" offset: 1316233158, size: 435037 bytes, sha1: B9243D50E82765CBC047333AC980B2E50B251C71, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/M_PROXY_T019_Generated_x6_y5_LOD2.uasset" offset: 1316668268, size: 1459 bytes, sha1: 76E42989C4C92DAA313970FD5292A87DF809E39D, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/M_PROXY_T019_Generated_x6_y5_LOD2.uexp" offset: 1316669800, size: 74965 bytes, sha1: 8DAF893BA70B588FF45082FEC399C457DAD94291, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/SM_PROXY_T019_Generated_x6_y5_LOD2.uasset" offset: 1317011456, size: 1436 bytes, sha1: 2B9E4DB2F47904D7DC5036262483DC0ECFC9C319, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/SM_PROXY_T019_Generated_x6_y5_LOD2.uexp" offset: 1317012965, size: 740261 bytes, sha1: B90FDC49FA5B368D0E854073B22D98716F784DF2, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/T019_Generated_x6_y5_LOD2.uexp" offset: 1317753315, size: 918 bytes, sha1: AA45485EA3E9F7F1BD96A475690C511684419C0C, compression: None.
+LogPakFile: Display: "Sublevels/Generated/T019_Generated_x6_y5LOD/T019_Generated_x6_y5_LOD2.umap" offset: 1317754286, size: 1415 bytes, sha1: DE40282FD7515639B9CCFCAAD4ACF506D3F83188, compression: Oodle.
+LogPakFile: Display: 1838 files (1127092867 bytes), (0 filtered bytes).
+LogPakFile: Display: Unreal pak executed in 0.504154 seconds

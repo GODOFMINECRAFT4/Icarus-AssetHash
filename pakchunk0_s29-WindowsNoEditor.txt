@@ -4,72 +4,72 @@ LogPakFile: Display: Pak File: J:\SteamLibrary\steamapps\common\Icarus\Icarus\Co
 LogPakFile: Display:     Version: 11
 LogPakFile: Display:     IndexOffset: 1221971439
 LogPakFile: Display:     IndexSize: 24138
-LogPakFile: Display:     IndexHash: 43E9FFFE6D85B9618BFD0038CCE434A370C167CE
+LogPakFile: Display:     IndexHash: 3EACC02414F67BCF2FDE9F6B45C47DE0A78EE716
 LogPakFile: Display:     bEncryptedIndex: 0
 LogPakFile: Display:     EncryptionKeyGuid: 00000000000000000000000000000000
 LogPakFile: Display:     CompressionMethods:
 LogPakFile: Display:         None
 LogPakFile: Display:         Oodle
-LogPakFile: Display: Unreal pak executed in 0.008929 seconds
+LogPakFile: Display: Unreal pak executed in 0.007666 seconds
 LogInit: Display: Loading text-based GConfig....
 LogPakFile: Display: Using command line for crypto configuration
 LogPakFile: Display: Mount point ../../../Icarus/Content/Maps/
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/WL_Rock_LayerInfo.uasset" offset: 0, size: 1014 bytes, sha1: 8E4EB9E227C8C55EA67DB93127A161747F041F5A, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/WL_Rock_LayerInfo.uexp" offset: 1067, size: 143 bytes, sha1: 3A1D1497EA3275DE4B55CF2CFB002F27003B3261, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/WL_GroundMuddy_LayerInfo.uasset" offset: 1263, size: 606 bytes, sha1: 46FC5E266C02718ED0900A55D149F7346ABF0EC7, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/WL_GroundMuddy_LayerInfo.uexp" offset: 1942, size: 143 bytes, sha1: 5148CD2DA17C7A05496CC5FC7230B833AFF02251, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/WL_GroundMoss_LayerInfo.uasset" offset: 2138, size: 606 bytes, sha1: A4279A0A7A6AF7246C3834C18FBE32F3070DD003, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/WL_GroundMoss_LayerInfo.uexp" offset: 2817, size: 143 bytes, sha1: BCF1B9D4B703E4BB88DAB71C10279DA378C6640D, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/WL_Dirt_LayerInfo.uasset" offset: 3013, size: 1014 bytes, sha1: 562CDAEF4F19A06FBFB8CFC9581C591AF169D4F7, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/WL_Dirt_LayerInfo.uexp" offset: 4080, size: 143 bytes, sha1: DAC83E278FE3345BBD2AC81BA06E31EF14F5318A, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/LC_Sand_LayerInfo.uasset" offset: 4276, size: 1018 bytes, sha1: BC73468D6030FB936473BCCA5407512D75A4B472, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/LC_Sand_LayerInfo.uexp" offset: 5347, size: 143 bytes, sha1: 2CC9BF5D625DA3E5B7B5991E6A91BA1CE8AABBAF, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/LC_Lava_LayerInfo.uasset" offset: 5543, size: 1014 bytes, sha1: 718583BAB3C255A8D0AF5FB8546DC5CD3C01B140, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/LC_Lava_LayerInfo.uexp" offset: 6610, size: 143 bytes, sha1: 07662AA2A27EF8CB235A493FA4D81E590D5410E2, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/DC_Sand_LayerInfo.uasset" offset: 6806, size: 1014 bytes, sha1: 991336A3501BDA90B14118665E0B10A995411F1F, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/DC_Sand_LayerInfo.uexp" offset: 7873, size: 143 bytes, sha1: C385FCD0C837B8E0651ABBC9B0E9ECCD7045D166, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/DC_Incline_LayerInfo.uasset" offset: 8069, size: 809 bytes, sha1: 7EA3BC14673ED79E8DC00A7CE63E90A0A13536A5, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/DC_Incline_LayerInfo.uexp" offset: 8931, size: 114 bytes, sha1: FAFC788714A6FE2A8BE09E48180FFA506A308D5E, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/DC_Dirt_LayerInfo.uasset" offset: 9098, size: 1014 bytes, sha1: 9E088D4CCD10EDFEDB07042657B70D8F3871B875, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/DC_Dirt_LayerInfo.uexp" offset: 10165, size: 143 bytes, sha1: 057B3D4EBF11E06744D9887D410EC21B4461C71D, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/CF_Needles_LayerInfo.uasset" offset: 10361, size: 1023 bytes, sha1: F0F188BF1C7459FA0DB89DA8BFC1234A7A375FAA, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/CF_Needles_LayerInfo.uexp" offset: 11437, size: 143 bytes, sha1: 0A65CEB1E44B04ABD3785828B040880756E82D99, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/CF_Moss_LayerInfo.uasset" offset: 11633, size: 1016 bytes, sha1: E37A7449DEAF52C3139D62160E469F1DD2741CE8, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/CF_Moss_LayerInfo.uexp" offset: 12702, size: 143 bytes, sha1: 01AC8A4FF919298541F56CD2F75CB9BB1FE1CC3C, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/CF_Dirt_LayerInfo.uasset" offset: 12898, size: 1014 bytes, sha1: 138E89A6A6109B4D3CE6270190E5E4496B224305, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/CF_Dirt_LayerInfo.uexp" offset: 13965, size: 143 bytes, sha1: 756E17C891D66344BEC0EF07D38E139D0619DA4A, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/C_Snowcap_LayerInfo.uasset" offset: 14161, size: 1020 bytes, sha1: 9AD82C87E4755BA81A10A16FCA7B2CAA828B9205, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/C_Snowcap_LayerInfo.uexp" offset: 15234, size: 143 bytes, sha1: 7EC34B40AD58961FBDE323ED077BCEE32C6FCABA, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/C_River_Stones_LayerInfo.uasset" offset: 15430, size: 611 bytes, sha1: F1F2B21C95D51B3375D6F97DF30C20202890005F, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/C_River_Stones_LayerInfo.uexp" offset: 16114, size: 143 bytes, sha1: CA73749B3997486C99258AE8C5872F363BBED7AF, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/C_Erosion_LayerInfo.uasset" offset: 16310, size: 1020 bytes, sha1: 2E1BCAACC6E55442AE490D4763497420A61037A1, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/C_Erosion_LayerInfo.uexp" offset: 17383, size: 143 bytes, sha1: 5F7324E9C56C295C88BF27307C768AC064362E53, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/AC_Snow_LayerInfo.uasset" offset: 17579, size: 1014 bytes, sha1: 920779D96B20FD96F5265A1C185E81B6DC4BF47E, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/AC_Snow_LayerInfo.uexp" offset: 18646, size: 143 bytes, sha1: 83121B974DCD038084598F7B0F6EA57C23DD9161, compression: None.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019.uexp" offset: 1048576, size: 421214542 bytes, sha1: C148D3F4D87D3B79999955AC5C5E2138368AE2C5, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Terrain_019.umap" offset: 422276423, size: 86144 bytes, sha1: DC4192508FE5AE40AA9760C20B0829A59C1A787F, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x6_y6.uexp" offset: 422576128, size: 1726492 bytes, sha1: 5EFA27282ACB60F8C7FC049ED0E4DA7DD0852AA3, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/LC_Lava_LayerInfo.uasset" offset: 0, size: 1014 bytes, sha1: 718583BAB3C255A8D0AF5FB8546DC5CD3C01B140, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/LC_Lava_LayerInfo.uexp" offset: 1067, size: 143 bytes, sha1: 07662AA2A27EF8CB235A493FA4D81E590D5410E2, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/DC_Sand_LayerInfo.uasset" offset: 1263, size: 1014 bytes, sha1: 991336A3501BDA90B14118665E0B10A995411F1F, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/DC_Sand_LayerInfo.uexp" offset: 2330, size: 143 bytes, sha1: C385FCD0C837B8E0651ABBC9B0E9ECCD7045D166, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/DC_Incline_LayerInfo.uasset" offset: 2526, size: 809 bytes, sha1: 7EA3BC14673ED79E8DC00A7CE63E90A0A13536A5, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/DC_Incline_LayerInfo.uexp" offset: 3388, size: 114 bytes, sha1: FAFC788714A6FE2A8BE09E48180FFA506A308D5E, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/DC_Dirt_LayerInfo.uasset" offset: 3555, size: 1014 bytes, sha1: 9E088D4CCD10EDFEDB07042657B70D8F3871B875, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/DC_Dirt_LayerInfo.uexp" offset: 4622, size: 143 bytes, sha1: 057B3D4EBF11E06744D9887D410EC21B4461C71D, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/CF_Needles_LayerInfo.uasset" offset: 4818, size: 1023 bytes, sha1: F0F188BF1C7459FA0DB89DA8BFC1234A7A375FAA, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/CF_Needles_LayerInfo.uexp" offset: 5894, size: 143 bytes, sha1: 0A65CEB1E44B04ABD3785828B040880756E82D99, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/CF_Moss_LayerInfo.uasset" offset: 6090, size: 1016 bytes, sha1: E37A7449DEAF52C3139D62160E469F1DD2741CE8, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/CF_Moss_LayerInfo.uexp" offset: 7159, size: 143 bytes, sha1: 01AC8A4FF919298541F56CD2F75CB9BB1FE1CC3C, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/CF_Dirt_LayerInfo.uasset" offset: 7355, size: 1014 bytes, sha1: 138E89A6A6109B4D3CE6270190E5E4496B224305, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/CF_Dirt_LayerInfo.uexp" offset: 8422, size: 143 bytes, sha1: 756E17C891D66344BEC0EF07D38E139D0619DA4A, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/C_Snowcap_LayerInfo.uasset" offset: 8618, size: 1020 bytes, sha1: 9AD82C87E4755BA81A10A16FCA7B2CAA828B9205, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/C_Snowcap_LayerInfo.uexp" offset: 9691, size: 143 bytes, sha1: 7EC34B40AD58961FBDE323ED077BCEE32C6FCABA, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/C_River_Stones_LayerInfo.uasset" offset: 9887, size: 611 bytes, sha1: F1F2B21C95D51B3375D6F97DF30C20202890005F, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/C_River_Stones_LayerInfo.uexp" offset: 10571, size: 143 bytes, sha1: CA73749B3997486C99258AE8C5872F363BBED7AF, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/C_Erosion_LayerInfo.uasset" offset: 10767, size: 1020 bytes, sha1: 2E1BCAACC6E55442AE490D4763497420A61037A1, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/C_Erosion_LayerInfo.uexp" offset: 11840, size: 143 bytes, sha1: 5F7324E9C56C295C88BF27307C768AC064362E53, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/AC_Snow_LayerInfo.uasset" offset: 12036, size: 1014 bytes, sha1: 920779D96B20FD96F5265A1C185E81B6DC4BF47E, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/AC_Snow_LayerInfo.uexp" offset: 13103, size: 143 bytes, sha1: 83121B974DCD038084598F7B0F6EA57C23DD9161, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/WL_Rock_LayerInfo.uasset" offset: 13299, size: 1014 bytes, sha1: 8E4EB9E227C8C55EA67DB93127A161747F041F5A, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/WL_Rock_LayerInfo.uexp" offset: 14366, size: 143 bytes, sha1: 3A1D1497EA3275DE4B55CF2CFB002F27003B3261, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/WL_GroundMuddy_LayerInfo.uasset" offset: 14562, size: 606 bytes, sha1: 46FC5E266C02718ED0900A55D149F7346ABF0EC7, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/WL_GroundMuddy_LayerInfo.uexp" offset: 15241, size: 143 bytes, sha1: 5148CD2DA17C7A05496CC5FC7230B833AFF02251, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/WL_GroundMoss_LayerInfo.uasset" offset: 15437, size: 606 bytes, sha1: A4279A0A7A6AF7246C3834C18FBE32F3070DD003, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/WL_GroundMoss_LayerInfo.uexp" offset: 16116, size: 143 bytes, sha1: BCF1B9D4B703E4BB88DAB71C10279DA378C6640D, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/WL_Dirt_LayerInfo.uasset" offset: 16312, size: 1014 bytes, sha1: 562CDAEF4F19A06FBFB8CFC9581C591AF169D4F7, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/WL_Dirt_LayerInfo.uexp" offset: 17379, size: 143 bytes, sha1: DAC83E278FE3345BBD2AC81BA06E31EF14F5318A, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/LC_Sand_LayerInfo.uasset" offset: 17575, size: 1018 bytes, sha1: BC73468D6030FB936473BCCA5407512D75A4B472, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019_sharedassets/LC_Sand_LayerInfo.uexp" offset: 18646, size: 143 bytes, sha1: 2CC9BF5D625DA3E5B7B5991E6A91BA1CE8AABBAF, compression: None.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019.uexp" offset: 1048576, size: 421212395 bytes, sha1: 750B36852EA224FAD6BBE0F920D643AB52085642, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Terrain_019.umap" offset: 422274276, size: 86319 bytes, sha1: F7AA630445DB52C1FA8E82E097F9D261B849BBF8, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x6_y6.uexp" offset: 422576128, size: 1726492 bytes, sha1: 4AE8A17FA33676E82E90B700985362B7D95514A8, compression: Oodle.
 LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x6_y6.umap" offset: 424302853, size: 120229 bytes, sha1: 852310375F1692D81E3C44743CA5BD5398163B4A, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x6_y7.uexp" offset: 424673280, size: 1252178 bytes, sha1: A6FDC8D46B55E907FDED996196583A9ED2C87FAF, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x6_y7.umap" offset: 425925643, size: 101613 bytes, sha1: 3A5911A73DB84FEE95A7141B5724805BB2CF8944, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y0.uexp" offset: 426027361, size: 1961 bytes, sha1: 9F6D614EDBD47608AC9261EEB7C0DF9EC3584993, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y0.umap" offset: 426029395, size: 3529 bytes, sha1: 96BA2A008293EC45AC29D199DB6F0BA1545ABB41, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y1.uexp" offset: 426032997, size: 200421 bytes, sha1: E75C603776CE1707E30CBB4BA337530CE99F36F1, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y1.umap" offset: 426233507, size: 45181 bytes, sha1: 9B034A32FF551355F75BD2E6754EC7160C763E3F, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x6_y7.uexp" offset: 424673280, size: 1252177 bytes, sha1: 1A3D5B534FCD20B6D4D88FCD0FE799E8B292B243, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x6_y7.umap" offset: 425925642, size: 101613 bytes, sha1: 3A5911A73DB84FEE95A7141B5724805BB2CF8944, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y0.uexp" offset: 426027360, size: 1961 bytes, sha1: 9F6D614EDBD47608AC9261EEB7C0DF9EC3584993, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y0.umap" offset: 426029394, size: 3529 bytes, sha1: 96BA2A008293EC45AC29D199DB6F0BA1545ABB41, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y1.uexp" offset: 426032996, size: 200421 bytes, sha1: E75C603776CE1707E30CBB4BA337530CE99F36F1, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y1.umap" offset: 426233506, size: 45181 bytes, sha1: 9B034A32FF551355F75BD2E6754EC7160C763E3F, compression: Oodle.
 LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y2.uexp" offset: 426770432, size: 696020 bytes, sha1: A75AC836F7AC7DCC6CFD3FCE931DC01FE1A68EDB, compression: Oodle.
 LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y2.umap" offset: 427466573, size: 48319 bytes, sha1: AF2524F7205D817A56464ABA5D95C2D675CD4C3A, compression: Oodle.
 LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y3.uexp" offset: 427819008, size: 700674 bytes, sha1: 22C839AE34A45B8B607CE738F05CC978E2E2D3D6, compression: Oodle.
 LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y3.umap" offset: 428519803, size: 50523 bytes, sha1: E2E5FAD94CE610D8A0F9F3C8AFF25E7CB0FEEA54, compression: Oodle.
 LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y4.uexp" offset: 428867584, size: 861585 bytes, sha1: 499B7942E737071CB72332066D7794EA76FE7F04, compression: Oodle.
 LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y4.umap" offset: 429729290, size: 50670 bytes, sha1: 50E0A4677E246472F17F79E29FD1BA15C3A53344, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y5.uexp" offset: 429916160, size: 1621875 bytes, sha1: C137CBA859C8C6E3AF8294B4BBB7AF93DE56E353, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y5.umap" offset: 431538268, size: 118072 bytes, sha1: B1B50F3DDB10196BEE259B5D7B17401A4C7E522E, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y6.uexp" offset: 432013312, size: 1655272 bytes, sha1: 1E16217E82E4DAB5A5EACDEA19E4B1915CA9E8BA, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y6.umap" offset: 433668785, size: 95343 bytes, sha1: F1A3EE22DD7BC549EAF4B10D03ECD797144FEA36, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y7.uexp" offset: 433764233, size: 128977 bytes, sha1: 8DF7D69A73091B2E66F8452C94BCDBB0DADCA47B, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y7.umap" offset: 433893299, size: 31056 bytes, sha1: C2F4B403CB3D413C39A2BD36C837D644BD8CF585, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x6_y6LOD/T_PROXY_T019_Generated_x6_y6_LOD1_Normal.uasset" offset: 433924428, size: 668 bytes, sha1: E19D2AC18D8A6A10A9A517040D3F4494D6F23696, compression: Oodle.
-LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x6_y6LOD/T_PROXY_T019_Generated_x6_y6_LOD1_Normal.uexp" offset: 433925169, size: 5744 bytes, sha1: 575490715518BE0CEE71E76FFA8803026178FC5C, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y5.uexp" offset: 429916160, size: 1621880 bytes, sha1: 7603959F40D8FB809B10674659E10628BC8F6BA4, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y5.umap" offset: 431538273, size: 118072 bytes, sha1: B1B50F3DDB10196BEE259B5D7B17401A4C7E522E, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y6.uexp" offset: 432013312, size: 1655275 bytes, sha1: B8F2F84906A3533EB311C831AAB7B2283712761A, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y6.umap" offset: 433668788, size: 95343 bytes, sha1: F1A3EE22DD7BC549EAF4B10D03ECD797144FEA36, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y7.uexp" offset: 433764236, size: 128977 bytes, sha1: 8DF7D69A73091B2E66F8452C94BCDBB0DADCA47B, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x7_y7.umap" offset: 433893302, size: 31056 bytes, sha1: C2F4B403CB3D413C39A2BD36C837D644BD8CF585, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x6_y6LOD/T_PROXY_T019_Generated_x6_y6_LOD1_Normal.uasset" offset: 433924431, size: 668 bytes, sha1: E19D2AC18D8A6A10A9A517040D3F4494D6F23696, compression: Oodle.
+LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x6_y6LOD/T_PROXY_T019_Generated_x6_y6_LOD1_Normal.uexp" offset: 433925172, size: 5744 bytes, sha1: 575490715518BE0CEE71E76FFA8803026178FC5C, compression: Oodle.
 LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x6_y6LOD/T_PROXY_T019_Generated_x6_y6_LOD1_Normal.ubulk" offset: 434110464, size: 5265698 bytes, sha1: 31CD9D1C2F5BEAA12A069CFD177E48AC7371FDE2, compression: Oodle.
 LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x6_y6LOD/T_PROXY_T019_Generated_x6_y6_LOD1_Diffuse.uasset" offset: 439376315, size: 914 bytes, sha1: 29BEC2793C25FD6B57AFB5377B93C3B2F329928B, compression: None.
 LogPakFile: Display: "Terrain_019_DLC/Sublevels/Generated/T019_Generated_x6_y6LOD/T_PROXY_T019_Generated_x6_y6_LOD1_Diffuse.uexp" offset: 439377282, size: 2272 bytes, sha1: 21CF88694360CCD00204B91C88035F95F255FE75, compression: Oodle.
@@ -743,5 +743,5 @@ LogPakFile: Display: "Terrain_021_DLC2/heightmap/heightmap_x3_y4LOD/SM_Landscape
 LogPakFile: Display: "Terrain_021_DLC2/heightmap/heightmap_x3_y4LOD/SM_LandscapeStreamingProxy_0_LOD1.uexp" offset: 1221845398, size: 123821 bytes, sha1: 7AF689247633FFA0071167CC380EBA3E126C6958, compression: Oodle.
 LogPakFile: Display: "Terrain_021_DLC2/heightmap/heightmap_x3_y4LOD/heightmap_x3_y4_LOD1.uexp" offset: 1221969292, size: 462 bytes, sha1: 228D4EDEF6057212973058E67F2BD60C647CFC93, compression: Oodle.
 LogPakFile: Display: "Terrain_021_DLC2/heightmap/heightmap_x3_y4LOD/heightmap_x3_y4_LOD1.umap" offset: 1221969827, size: 1539 bytes, sha1: 3D509D99973214719902E64F47AD7DE22F67C467, compression: Oodle.
-LogPakFile: Display: 729 files (1134923251 bytes), (0 filtered bytes).
-LogPakFile: Display: Unreal pak executed in 0.277992 seconds
+LogPakFile: Display: 729 files (1134921286 bytes), (0 filtered bytes).
+LogPakFile: Display: Unreal pak executed in 0.164976 seconds

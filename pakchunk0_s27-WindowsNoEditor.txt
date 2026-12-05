@@ -4,13 +4,13 @@ LogPakFile: Display: Pak File: J:\SteamLibrary\steamapps\common\Icarus\Icarus\Co
 LogPakFile: Display:     Version: 11
 LogPakFile: Display:     IndexOffset: 1052398333
 LogPakFile: Display:     IndexSize: 21234
-LogPakFile: Display:     IndexHash: 648EAB3E323D9B5CC98E0A0DB350475A6358994D
+LogPakFile: Display:     IndexHash: E6833E66F11CB845709BB08E340D317438D6F1F7
 LogPakFile: Display:     bEncryptedIndex: 0
 LogPakFile: Display:     EncryptionKeyGuid: 00000000000000000000000000000000
 LogPakFile: Display:     CompressionMethods:
 LogPakFile: Display:         None
 LogPakFile: Display:         Oodle
-LogPakFile: Display: Unreal pak executed in 0.009408 seconds
+LogPakFile: Display: Unreal pak executed in 0.006437 seconds
 LogInit: Display: Loading text-based GConfig....
 LogPakFile: Display: Using command line for crypto configuration
 LogPakFile: Display: Mount point ../../../Icarus/Content/Maps/
@@ -42,8 +42,8 @@ LogPakFile: Display: "Terrain_017_STYX/Terrain_017_sharedassets/C_Erosion_LayerI
 LogPakFile: Display: "Terrain_017_STYX/Terrain_017_sharedassets/C_Erosion_LayerInfo.uexp" offset: 14854, size: 143 bytes, sha1: F5550E88846AB590E723B68E725DD5C6D963D8E4, compression: None.
 LogPakFile: Display: "Terrain_017_STYX/Terrain_017_sharedassets/AC_Snow_LayerInfo.uasset" offset: 15050, size: 1015 bytes, sha1: F78F6A9AD688F77F297EB57C85C4EC5455950BDE, compression: None.
 LogPakFile: Display: "Terrain_017_STYX/Terrain_017_sharedassets/AC_Snow_LayerInfo.uexp" offset: 16118, size: 143 bytes, sha1: FE4B921D4B9B0912704805361AD7762385729BEF, compression: None.
-LogPakFile: Display: "Terrain_017_STYX/Terrain_017.uexp" offset: 1048576, size: 372245975 bytes, sha1: BC680AC3C3CA0ED6F617140596BCE4DD33D4E121, compression: Oodle.
-LogPakFile: Display: "Terrain_017_STYX/Terrain_017.umap" offset: 373304144, size: 84300 bytes, sha1: AF690CBAC99C1B9EE62F500CF49660BC473E7030, compression: Oodle.
+LogPakFile: Display: "Terrain_017_STYX/Terrain_017.uexp" offset: 1048576, size: 372246156 bytes, sha1: 94C7724B8533D9E7ABD8AB4318D5573BB736FD59, compression: Oodle.
+LogPakFile: Display: "Terrain_017_STYX/Terrain_017.umap" offset: 373304325, size: 84577 bytes, sha1: 166D9C29DFDC59E357139659F6B4C7B156A579EA, compression: Oodle.
 LogPakFile: Display: "Terrain_019_DLC/heightmap/heightmap_x0_y0.uexp" offset: 374341632, size: 2540361 bytes, sha1: 444C107161F0EA1E1E3395707833A4D3B2FA2574, compression: Oodle.
 LogPakFile: Display: "Terrain_019_DLC/heightmap/heightmap_x0_y0.ubulk" offset: 376882482, size: 61585 bytes, sha1: DCEDF19C2EF9BC605C3B961392028CDD043EB4F4, compression: Oodle.
 LogPakFile: Display: "Terrain_019_DLC/heightmap/heightmap_x0_y0.umap" offset: 376944236, size: 8968 bytes, sha1: 745AFF94AAF84364662ADE5B1B2E84E1758E30D8, compression: Oodle.
@@ -584,5 +584,5 @@ LogPakFile: Display: "Terrain_019_DLC/heightmap/heightmap_x4_y3LOD/SM_LandscapeS
 LogPakFile: Display: "Terrain_019_DLC/heightmap/heightmap_x4_y3LOD/SM_LandscapeStreamingProxy_0_LOD1.uexp" offset: 1052381864, size: 14225 bytes, sha1: 0736010B452CF6D336BFDE9EB9C4EC0EE089090E, compression: Oodle.
 LogPakFile: Display: "Terrain_019_DLC/heightmap/heightmap_x4_y3LOD/heightmap_x4_y3_LOD1.uexp" offset: 1052396162, size: 488 bytes, sha1: A69EC0D2EA06B59F6ADC74CCBD5A5E57D7AE69D1, compression: Oodle.
 LogPakFile: Display: "Terrain_019_DLC/heightmap/heightmap_x4_y3LOD/heightmap_x4_y3_LOD1.umap" offset: 1052396723, size: 1537 bytes, sha1: 237F030E2D1B47E601232EB499570C4A620CBDB9, compression: Oodle.
-LogPakFile: Display: 570 files (984025593 bytes), (0 filtered bytes).
-LogPakFile: Display: Unreal pak executed in 0.216084 seconds
+LogPakFile: Display: 570 files (984026051 bytes), (0 filtered bytes).
+LogPakFile: Display: Unreal pak executed in 0.141001 seconds

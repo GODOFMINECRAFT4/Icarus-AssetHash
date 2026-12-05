@@ -4,13 +4,13 @@ LogPakFile: Display: Pak File: J:\SteamLibrary\steamapps\common\Icarus\Icarus\Co
 LogPakFile: Display:     Version: 11
 LogPakFile: Display:     IndexOffset: 1149813462
 LogPakFile: Display:     IndexSize: 49787
-LogPakFile: Display:     IndexHash: BEBF376D109374388F513B596E32B62D7E3A4A82
+LogPakFile: Display:     IndexHash: 23F6AFD38126450BFFB51EF11EA9670C803FB869
 LogPakFile: Display:     bEncryptedIndex: 0
 LogPakFile: Display:     EncryptionKeyGuid: 00000000000000000000000000000000
 LogPakFile: Display:     CompressionMethods:
 LogPakFile: Display:         None
 LogPakFile: Display:         Oodle
-LogPakFile: Display: Unreal pak executed in 0.010180 seconds
+LogPakFile: Display: Unreal pak executed in 0.007809 seconds
 LogInit: Display: Loading text-based GConfig....
 LogPakFile: Display: Using command line for crypto configuration
 LogPakFile: Display: Mount point ../../../Icarus/Content/Maps/Terrain_017_STYX/
@@ -41,10 +41,10 @@ LogPakFile: Display: "HeightMap/HeightMap_x4_y6.umap" offset: 144788021, size: 1
 LogPakFile: Display: "HeightMap/HeightMap_x4_y7.uexp" offset: 145752064, size: 12410820 bytes, sha1: 2EF7887968DE5D727DAA1F0F8BB49C6B0BAB07B7, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x4_y7.ubulk" offset: 158334976, size: 3065665 bytes, sha1: C6A0276D5A2411D1DCC77F563CAA33D1EDA17BF3, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x4_y7.umap" offset: 161400810, size: 12217 bytes, sha1: 1F18A7E6C8651C28AD56729128060B9B37D508C1, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x5_y0.uexp" offset: 161480704, size: 3700464 bytes, sha1: 80A640ED28B88DCD1803FE54D290A0B3BEBE0874, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x5_y0.uexp" offset: 161480704, size: 3700471 bytes, sha1: 15FC40EB42365E7CC7FA9AB887E087B71D623B8B, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x5_y0.ubulk" offset: 165675008, size: 1232359 bytes, sha1: 2EE54634B3993568DD82E9DD7B1FB57618E4CF50, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x5_y0.umap" offset: 166907536, size: 12689 bytes, sha1: E71E234720BFF94ACFFAA05EB984A932AF95179F, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x5_y1.uexp" offset: 167772160, size: 10299303 bytes, sha1: CA2836EFCB81FA3EBD55DE1A180FF1A90371C585, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x5_y1.uexp" offset: 167772160, size: 10299239 bytes, sha1: BC7CA5C986DC0F410A156D0D1D2FFDC1920AD63E, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x5_y1.ubulk" offset: 178257920, size: 3149016 bytes, sha1: 44E9CCB2D1FB9C08AE4362162BE5AC2060197E8A, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x5_y1.umap" offset: 181407137, size: 15714 bytes, sha1: 33713382584BBB88F3D3EF80142CBDF65E08B3D3, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x5_y2.uexp" offset: 182452224, size: 9811541 bytes, sha1: 0D456309D8FCEB753303720781BFF4F0CE52A08A, compression: Oodle.
@@ -65,16 +65,16 @@ LogPakFile: Display: "HeightMap/HeightMap_x5_y6.umap" offset: 272107445, size: 1
 LogPakFile: Display: "HeightMap/HeightMap_x5_y7.uexp" offset: 272629760, size: 10397121 bytes, sha1: C54F0B6FA511715D6E0DBCA61C9465824B624A31, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x5_y7.ubulk" offset: 283115520, size: 3326848 bytes, sha1: 113C60672F20B5BF19C0F48B1D5C0163EE9C78E6, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x5_y7.umap" offset: 286442553, size: 13228 bytes, sha1: 95CC0898772FA1436BAD213680676217CB75909E, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x6_y0.uexp" offset: 287309824, size: 4049970 bytes, sha1: 00C200F4FCABB2A2FE63F92151249DA3F3CF5B2C, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x6_y0.uexp" offset: 287309824, size: 4049969 bytes, sha1: 13C442F30C850E35483A951B37595022D0AD1886, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x6_y0.ubulk" offset: 291504128, size: 1187072 bytes, sha1: 7DE37575F14938324C0BCD33D45EFF3728685FEC, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x6_y0.umap" offset: 292691369, size: 12663 bytes, sha1: 0456FB97FAC4AF1B1A6670D462BDBC6AFD802609, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x6_y1.uexp" offset: 293601280, size: 9671785 bytes, sha1: 800A7E2B9B0799CF832FAB2E7B8CAB0087BE035F, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x6_y1.uexp" offset: 293601280, size: 9671789 bytes, sha1: 3AF54AF58BB44CFC0E6152C9BE9070EDA571596A, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x6_y1.ubulk" offset: 304087040, size: 3169495 bytes, sha1: 8EBFBADDB77FD5597B87F036AD6E6ACBB838269F, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x6_y1.umap" offset: 307256720, size: 15888 bytes, sha1: 8CF0B84545AAC253F89D045F11BE9DFA3B570FA6, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x6_y2.uexp" offset: 308281344, size: 6263174 bytes, sha1: 93C1D914D6048A25449BB51356A7ACB9BD22E8D6, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x6_y2.uexp" offset: 308281344, size: 6263178 bytes, sha1: 632A38B2DE1529448A980BEEEEB4920D130B8A97, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x6_y2.ubulk" offset: 314572800, size: 2530139 bytes, sha1: 71D2DF02C3433E9532C71D023AD4323B089E622E, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x6_y2.umap" offset: 317103124, size: 14746 bytes, sha1: 05EA7046A203E23350360DC83AAA2B1E93BEAFF0, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x6_y3.uexp" offset: 317718528, size: 11028096 bytes, sha1: D8477F282FA9A8F017B27349BBE85BFA464A1AC9, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x6_y3.uexp" offset: 317718528, size: 11028095 bytes, sha1: 52CF4546761224A8F1114A69EC6CFA1BB5111621, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x6_y3.ubulk" offset: 329252864, size: 3278435 bytes, sha1: 53B624DC3E5661EDE327FAA3D10F56ABA312B1A2, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x6_y3.umap" offset: 332531516, size: 19426 bytes, sha1: 16E8B31F215CEE8B76C91D5AE7BC336FD11A0770, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x6_y4.uexp" offset: 333447168, size: 18826645 bytes, sha1: 33978BE8007F550471C902CE888A99F9A47908CD, compression: Oodle.
@@ -89,16 +89,16 @@ LogPakFile: Display: "HeightMap/HeightMap_x6_y6.umap" offset: 384057078, size: 1
 LogPakFile: Display: "HeightMap/HeightMap_x6_y7.uexp" offset: 384827392, size: 7328111 bytes, sha1: BD64AF59F1E994CF7EDBA166C35A5D216998E9A5, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x6_y7.ubulk" offset: 392167424, size: 3023747 bytes, sha1: 0DD1F03964A0D3FD6AF159918484BB31D27F3918, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x6_y7.umap" offset: 395191356, size: 12807 bytes, sha1: E52FF163369BDCD8DE10EE3EF46FC71C1E34FE86, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x7_y0.uexp" offset: 395313152, size: 3142444 bytes, sha1: E8C9DCB4100033ABFE03522DF85190B39A8E32B1, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x7_y0.uexp" offset: 395313152, size: 3142442 bytes, sha1: 14D487D98F6C589E83B6B5717B8AE26E4FA29E34, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x7_y0.ubulk" offset: 398458880, size: 831689 bytes, sha1: 794C9F4DF15746314F0D187D97BFD2080582CDE5, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x7_y0.umap" offset: 399290738, size: 10860 bytes, sha1: 9E3EA942CFB54FE6F29CF85B6750917BDBA857D2, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x7_y1.uexp" offset: 399507456, size: 4258236 bytes, sha1: B0D1370863722491A9D19DC7DC4D9CE32BC22C1B, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x7_y1.uexp" offset: 399507456, size: 4258228 bytes, sha1: 6E4A2F6C9540E5C6C78D18595D7EF78FDA1E421F, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x7_y1.ubulk" offset: 404750336, size: 1867512 bytes, sha1: 1DD06A340AC24674C26A4FBABF06543D26B29144, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x7_y1.umap" offset: 406618017, size: 12195 bytes, sha1: 86CC292BDBD524D29FA96881D60C27B991E344EA, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x7_y2.uexp" offset: 406847488, size: 4347347 bytes, sha1: D656EA1B04BD2F1C391C3B730B861F4B1215EE87, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x7_y2.uexp" offset: 406847488, size: 4347331 bytes, sha1: E24F42B8B85EE202FF777CAECF342309D1F1A9A8, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x7_y2.ubulk" offset: 412090368, size: 2389310 bytes, sha1: 8082876F3AB7A63C4ED9A693DE93BE8F3DDBE2F7, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x7_y2.umap" offset: 414479847, size: 12539 bytes, sha1: 49CB34A8DA6348059091B30E945894AD4C54A119, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x7_y3.uexp" offset: 415236096, size: 5485010 bytes, sha1: 967DBF26D6890465C7A72E33ACD3E5B1EBA6E355, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x7_y3.uexp" offset: 415236096, size: 5485002 bytes, sha1: 5ACB042F8D41E49FD8EF83B33C28A3ADEADA6664, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x7_y3.ubulk" offset: 421527552, size: 2471385 bytes, sha1: BE3B46FC1681391C10FB13A5F856A14F72BDA156, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x7_y3.umap" offset: 423999106, size: 14119 bytes, sha1: 2EAD33DB2DDF8862D3EF932C723C40568E72D6D9, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x7_y4.uexp" offset: 424673280, size: 12522792 bytes, sha1: 061968D05E0BE42E99CC4BAA6BC6BCDA004643F0, compression: Oodle.
@@ -401,20 +401,20 @@ LogPakFile: Display: "HeightMap/HeightMap_x6_y6LOD/SM_LandscapeStreamingProxy_0_
 LogPakFile: Display: "HeightMap/HeightMap_x6_y6LOD/SM_LandscapeStreamingProxy_0_LOD1.uexp" offset: 670927063, size: 15787 bytes, sha1: 57460A48B79F3D01C1238F8BEA3CAFE005D845C3, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x6_y6LOD/HeightMap_x6_y6_LOD1.uexp" offset: 670942923, size: 393 bytes, sha1: 58635846F9C2CCA40E71045C1AE0271FDD12C8EC, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x6_y6LOD/HeightMap_x6_y6_LOD1.umap" offset: 670943389, size: 1541 bytes, sha1: A8FAEE4A206DA71BD4846C49AC83ABACEFE7B8C7, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/T_LandscapeStreamingProxy_0_LOD1_D.uasset" offset: 670945003, size: 790 bytes, sha1: A878517C160BBA833C8B14A0FF41276F53E81E10, compression: None.
-LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/T_LandscapeStreamingProxy_0_LOD1_D.uexp" offset: 670945846, size: 2218 bytes, sha1: 6BB4B8BF2B88BB15671B2F1CF499D966FA3CF511, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/T_LandscapeStreamingProxy_0_LOD1_D.ubulk" offset: 671088640, size: 1864343 bytes, sha1: 00848A394B819FF193B98BA6C1EF0414705D6277, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/T_LandscapeStreamingProxy_0_LOD1_N.uasset" offset: 672953088, size: 1002 bytes, sha1: 17A4346E3E5ED0A7ED2C5F167F0E6EE8C9B5447E, compression: None.
-LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/T_LandscapeStreamingProxy_0_LOD1_N.uexp" offset: 672954143, size: 5757 bytes, sha1: ED4B451D159D9A7DC9E4977A81219BA1BAFA6A55, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/T_LandscapeStreamingProxy_0_LOD1_N.ubulk" offset: 673185792, size: 5449649 bytes, sha1: E4A083FE7F89A96F8E4F2CE4F28A326D713E0818, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/M_LandscapeStreamingProxy_0_LOD1.uasset" offset: 678635594, size: 860 bytes, sha1: 13D099A6A14D9A30BFBA9FC74057E082724111C0, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/M_LandscapeStreamingProxy_0_LOD1.uexp" offset: 678636527, size: 39402 bytes, sha1: 2E642993F90B221A659D392D3EC811AED6125FC2, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/SM_LandscapeStreamingProxy_0_LOD1.uasset" offset: 678676002, size: 1422 bytes, sha1: 3F5234BCB49E095822AB1FD64E8B536D62FE418C, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/SM_LandscapeStreamingProxy_0_LOD1.uexp" offset: 678677497, size: 15611 bytes, sha1: 86C07CBA73E60A28DF00F39EBE54DEB7ECA804FE, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/HeightMap_x6_y7_LOD1.uexp" offset: 678693181, size: 396 bytes, sha1: 0904FE578F6A0CE99C3F36257B27749F1CFFAC21, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/HeightMap_x6_y7_LOD1.umap" offset: 678693650, size: 1541 bytes, sha1: 0D09E06B05B422025BC82CAEEDBCE94D8263FA0D, compression: Oodle.
-LogPakFile: Display: "HeightMap/HeightMap_x7_y0LOD/T_LandscapeStreamingProxy_0_LOD1_N.uasset" offset: 678695264, size: 1002 bytes, sha1: F45889B8FB582A5FF4F6EE15A14D951CE7A248C8, compression: None.
-LogPakFile: Display: "HeightMap/HeightMap_x7_y0LOD/T_LandscapeStreamingProxy_0_LOD1_N.uexp" offset: 678696319, size: 4998 bytes, sha1: 974795B493CD2E506D19F0CB16CAF5A388E142A7, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/T_LandscapeStreamingProxy_0_LOD1_N.uasset" offset: 670945003, size: 1002 bytes, sha1: 17A4346E3E5ED0A7ED2C5F167F0E6EE8C9B5447E, compression: None.
+LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/T_LandscapeStreamingProxy_0_LOD1_N.uexp" offset: 670946058, size: 5757 bytes, sha1: ED4B451D159D9A7DC9E4977A81219BA1BAFA6A55, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/T_LandscapeStreamingProxy_0_LOD1_N.ubulk" offset: 671088640, size: 5449649 bytes, sha1: E4A083FE7F89A96F8E4F2CE4F28A326D713E0818, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/T_LandscapeStreamingProxy_0_LOD1_D.uasset" offset: 676538442, size: 790 bytes, sha1: A878517C160BBA833C8B14A0FF41276F53E81E10, compression: None.
+LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/T_LandscapeStreamingProxy_0_LOD1_D.uexp" offset: 676539285, size: 2218 bytes, sha1: 6BB4B8BF2B88BB15671B2F1CF499D966FA3CF511, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/T_LandscapeStreamingProxy_0_LOD1_D.ubulk" offset: 677380096, size: 1864343 bytes, sha1: 00848A394B819FF193B98BA6C1EF0414705D6277, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/M_LandscapeStreamingProxy_0_LOD1.uasset" offset: 679244544, size: 860 bytes, sha1: 13D099A6A14D9A30BFBA9FC74057E082724111C0, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/M_LandscapeStreamingProxy_0_LOD1.uexp" offset: 679245477, size: 39402 bytes, sha1: 2E642993F90B221A659D392D3EC811AED6125FC2, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/SM_LandscapeStreamingProxy_0_LOD1.uasset" offset: 679284952, size: 1422 bytes, sha1: 3F5234BCB49E095822AB1FD64E8B536D62FE418C, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/SM_LandscapeStreamingProxy_0_LOD1.uexp" offset: 679286447, size: 15611 bytes, sha1: 86C07CBA73E60A28DF00F39EBE54DEB7ECA804FE, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/HeightMap_x6_y7_LOD1.uexp" offset: 679302131, size: 396 bytes, sha1: 0904FE578F6A0CE99C3F36257B27749F1CFFAC21, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x6_y7LOD/HeightMap_x6_y7_LOD1.umap" offset: 679302600, size: 1541 bytes, sha1: 0D09E06B05B422025BC82CAEEDBCE94D8263FA0D, compression: Oodle.
+LogPakFile: Display: "HeightMap/HeightMap_x7_y0LOD/T_LandscapeStreamingProxy_0_LOD1_N.uasset" offset: 679304214, size: 1002 bytes, sha1: F45889B8FB582A5FF4F6EE15A14D951CE7A248C8, compression: None.
+LogPakFile: Display: "HeightMap/HeightMap_x7_y0LOD/T_LandscapeStreamingProxy_0_LOD1_N.uexp" offset: 679305269, size: 4998 bytes, sha1: 974795B493CD2E506D19F0CB16CAF5A388E142A7, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x7_y0LOD/T_LandscapeStreamingProxy_0_LOD1_N.ubulk" offset: 679477248, size: 5236877 bytes, sha1: 0B4AE523C5E1676D190AAE954708C27F628F06BD, compression: Oodle.
 LogPakFile: Display: "HeightMap/HeightMap_x7_y0LOD/T_LandscapeStreamingProxy_0_LOD1_D.uasset" offset: 684714278, size: 790 bytes, sha1: 76CD62D50C6CB29E62F4B2070A11E715245007C2, compression: None.
 LogPakFile: Display: "HeightMap/HeightMap_x7_y0LOD/T_LandscapeStreamingProxy_0_LOD1_D.uexp" offset: 684715121, size: 1628 bytes, sha1: 551AE970499FF5B25F6AAB6E2649F1F53ACA755B, compression: Oodle.
@@ -513,7 +513,7 @@ LogPakFile: Display: "Sublevels/Developer/T017_Developer_Blue.uexp" offset: 7444
 LogPakFile: Display: "Sublevels/Developer/T017_Developer_Blue.umap" offset: 751154515, size: 172268 bytes, sha1: 98E46B852F906FD2571211E4714314112CBD5F07, compression: Oodle.
 LogPakFile: Display: "Sublevels/Developer/T017_Developer_Green.uexp" offset: 751828992, size: 6543814 bytes, sha1: 6570E3E2356139257F20E57E9E951449F559FCBF, compression: Oodle.
 LogPakFile: Display: "Sublevels/Developer/T017_Developer_Green.umap" offset: 758373247, size: 260248 bytes, sha1: D274BD2FB9D70BAC8FCD46F3330B09E1831EF745, compression: Oodle.
-LogPakFile: Display: "Sublevels/Developer/T017_Developer_Red.uexp" offset: 759169024, size: 4028778 bytes, sha1: BF6FCED25DEE92F4AFFDF53030D210E10951BD5D, compression: Oodle.
+LogPakFile: Display: "Sublevels/Developer/T017_Developer_Red.uexp" offset: 759169024, size: 4028778 bytes, sha1: 1560D19997CD08DEEB61E9CAFACC03D3C11FDCEB, compression: Oodle.
 LogPakFile: Display: "Sublevels/Developer/T017_Developer_Red.umap" offset: 763198083, size: 153477 bytes, sha1: 7AD58A9E18D7989591F4278EDA76B96F2AE5F09F, compression: Oodle.
 LogPakFile: Display: "Sublevels/Developer/T017_Developer_Yellow.uexp" offset: 763363328, size: 3162401 bytes, sha1: 431D40BD4A92EF432CC1A243E8AC78372377A50A, compression: Oodle.
 LogPakFile: Display: "Sublevels/Developer/T017_Developer_Yellow.umap" offset: 766525946, size: 96189 bytes, sha1: C641B47720D52EC11298E54846E7ADE473C6F1AB, compression: Oodle.
@@ -579,10 +579,10 @@ LogPakFile: Display: "Sublevels/Generated/T017_Generated_x3_y4.uexp" offset: 794
 LogPakFile: Display: "Sublevels/Generated/T017_Generated_x3_y4.umap" offset: 798403348, size: 106060 bytes, sha1: 5623173FBC929F74FC89B60AFA2135C828FD2F30, compression: Oodle.
 LogPakFile: Display: "Sublevels/Generated/T017_Generated_x3_y5.uexp" offset: 799014912, size: 1948924 bytes, sha1: 5707FF8BD1FB81E69A0998DF1B70851A6E733DE4, compression: Oodle.
 LogPakFile: Display: "Sublevels/Generated/T017_Generated_x3_y5.umap" offset: 800964005, size: 75207 bytes, sha1: 1C3190DDD36B35DE2F16B499ECB076299D46F5B1, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T017_Generated_x3_y6.uexp" offset: 801112064, size: 1784661 bytes, sha1: 350F7B3132DDDF51B17AA53D26B2ADD913F5BE93, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T017_Generated_x3_y6.umap" offset: 802896878, size: 57784 bytes, sha1: 0FA225BA593ABA3CD193F5D12B76BB146A1F068F, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T017_Generated_x3_y7.uexp" offset: 802954751, size: 155234 bytes, sha1: 6D1D28D4BE52CB9E37EEDD8A46A9DE003EDF19E7, compression: Oodle.
-LogPakFile: Display: "Sublevels/Generated/T017_Generated_x3_y7.umap" offset: 803110074, size: 33491 bytes, sha1: 0883CD962F88B8DA4D51D32A42242EA86F03E4C2, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T017_Generated_x3_y6.uexp" offset: 801112064, size: 1784662 bytes, sha1: EE0B9BC9554AA6F3E1349C3CC63E0205EA11DBBF, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T017_Generated_x3_y6.umap" offset: 802896879, size: 57784 bytes, sha1: 0FA225BA593ABA3CD193F5D12B76BB146A1F068F, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T017_Generated_x3_y7.uexp" offset: 802954752, size: 155234 bytes, sha1: 6D1D28D4BE52CB9E37EEDD8A46A9DE003EDF19E7, compression: Oodle.
+LogPakFile: Display: "Sublevels/Generated/T017_Generated_x3_y7.umap" offset: 803110075, size: 33491 bytes, sha1: 0883CD962F88B8DA4D51D32A42242EA86F03E4C2, compression: Oodle.
 LogPakFile: Display: "Sublevels/Generated/T017_Generated_x4_y0.uexp" offset: 803209216, size: 201676 bytes, sha1: BBDC03740E8C83F98375E7CCDA1E2AB70590AE02, compression: Oodle.
 LogPakFile: Display: "Sublevels/Generated/T017_Generated_x4_y0.umap" offset: 803410965, size: 15292 bytes, sha1: 272172226A7BBC180E5B14C9EC58D299CC72CE8F, compression: Oodle.
 LogPakFile: Display: "Sublevels/Generated/T017_Generated_x4_y1.uexp" offset: 803426330, size: 258789 bytes, sha1: 10A7EE3CB326445FF861293A38C394C36B487ADB, compression: Oodle.
@@ -2111,5 +2111,5 @@ LogPakFile: Display: "Sublevels/Generated/T017_Generated_x7_y6LOD/SM_PROXY_T017_
 LogPakFile: Display: "Sublevels/Generated/T017_Generated_x7_y6LOD/SM_PROXY_T017_Generated_x7_y6_LOD2.uexp" offset: 1149752650, size: 58280 bytes, sha1: 6834A43CCF286FC262054EAB90D2A4E0738EF137, compression: Oodle.
 LogPakFile: Display: "Sublevels/Generated/T017_Generated_x7_y6LOD/T017_Generated_x7_y6_LOD2.uexp" offset: 1149811003, size: 918 bytes, sha1: 28B43D2EACF4CAFFB4F1269BE2563951672BF089, compression: None.
 LogPakFile: Display: "Sublevels/Generated/T017_Generated_x7_y6LOD/T017_Generated_x7_y6_LOD2.umap" offset: 1149811974, size: 1415 bytes, sha1: 5EE572727013096DDAAFECD34AFC9C24D861E655, compression: Oodle.
-LogPakFile: Display: 2097 files (1000088458 bytes), (0 filtered bytes).
-LogPakFile: Display: Unreal pak executed in 0.845405 seconds
+LogPakFile: Display: 2097 files (1000088374 bytes), (0 filtered bytes).
+LogPakFile: Display: Unreal pak executed in 0.598968 seconds
